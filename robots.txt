@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /sample-report.pdf
 
 Sitemap: https://doclethealth.com/sitemap.xml
