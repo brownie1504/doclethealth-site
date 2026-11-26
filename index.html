@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doclet: your family's medical records, on your iPhone</title>
+<meta name="description" content="Doclet keeps a family's medical records on your iPhone, privately: lab reports, prescriptions, the vaccination card, growth and medicines. No account, no cloud. Nothing leaves the phone.">
+<meta property="og:title" content="Doclet: your family's medical records, on your iPhone">
+<meta property="og:description" content="Scan a lab report and Doclet files it under the right person, values exactly as printed. No account, no cloud. Nothing leaves the phone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://doclethealth.com/">
+<meta property="og:image" content="https://doclethealth.com/icon.png">
+<link rel="canonical" href="https://doclethealth.com/">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+<!-- The page moves only for readers who have not asked their device for less motion. Without this
+     class, or without scripts at all, every section is laid out still and complete. -->
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js');</script>
+</head>
+<body class="home">
+<header class="bar"><div class="bar-in">
+  <a class="brand" href="./"><img src="icon.png" alt="">Doclet</a>
+  <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
+</div></header>
+
+<main>
+
+<!-- 1. The opening. -->
+<section class="hero">
+  <i class="glow g1" aria-hidden="true"></i><i class="glow g2" aria-hidden="true"></i>
+  <p class="eyebrow" data-reveal>Doclet for iPhone</p>
+  <h1 class="display" data-reveal style="--d:1">Your family's medical records, out of the drawer.</h1>
+  <p class="sub" data-reveal style="--d:2">Every lab report, prescription and vaccination for everyone you look after, kept on your iPhone and nowhere else.</p>
+  <!-- When the app is on the App Store, put Apple's "Download on the App Store" badge here, linked to the listing. -->
+  <p data-reveal style="--d:3"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Coming soon to the App Store</span></p>
+
+  <div class="hero-stage" data-scene="pass">
+    <div class="chip ca" aria-hidden="true"><i class="ic" style="--c:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/></svg></i><div><small>Hemoglobin</small><b>14.2 <span>g/dL</span></b></div></div>
+    <div class="chip cb" aria-hidden="true"><i class="ic" style="--c:var(--pink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.800-1.200-8-4.500-8-9V6l8-3z"/><path d="M8.800 12l2.200 2.200 4.200-4.400"/></svg></i><div><small>Due 14 Dec</small><b>Typhoid booster</b></div></div>
+    <div class="chip cc" aria-hidden="true"><i class="ic" style="--c:var(--warm)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-35 12 12)"/><path d="M9.700 8.700l4.600 6.600"/></svg></i><div><small>8:00 AM</small><b>Paracetamol <span>500 mg</span></b></div></div>
+    <div class="hero-phone"><div class="phone"><img src="shot-home.png" width="603" height="1311" alt="Doclet's home screen: a greeting, the family's names, a button to scan a report, and the latest results with the range printed on each report."></div></div>
+  </div>
+</section>
+
+<!-- 2. The drawer: the mess every family knows, gathered into one phone as the page scrolls. -->
+<section class="pin drawer" data-scene="drawer" style="--len:250vh">
+  <div class="stage">
+    <div class="captions">
+      <h2 class="title cap c1">Every family has <em>that</em> drawer.</h2>
+      <p class="title cap c2">Reports from three labs. Prescriptions on WhatsApp. A vaccination card… somewhere.</p>
+      <p class="title cap c3">Doclet turns the drawer into one file.</p>
+    </div>
+    <div class="pile">
+      <i class="halo" aria-hidden="true"></i>
+      <div class="phone"><img loading="lazy" src="shot-home.png" width="603" height="1311" alt=""></div>
+
+      <div class="paper" aria-hidden="true" style="--w:150px;--h:200px;--xn:-31;--yn:-10;--r:-12deg;--dl:0;--i:0"><div class="float leaf rep" style="--hc:#2F6FED"><i class="hd"></i><i class="ln w60"></i><i class="ln w40"></i><b>BLOOD COUNT REPORT</b><p><span>Hemoglobin</span><span>14.2</span></p><p><span>Hematocrit</span><span>42.9</span></p><p><span>MCV</span><span>88.6</span></p><i class="ln w80"></i><i class="ln w55"></i><i class="ln w70"></i></div></div>
+      <div class="paper" aria-hidden="true" style="--w:150px;--h:200px;--xn:30;--yn:-13;--r:9deg;--dl:.1;--i:1"><div class="float leaf rep" style="--hc:#12877C"><i class="hd"></i><i class="ln w50"></i><i class="ln w35"></i><b>LIPID PROFILE</b><i class="ln w90"></i><i class="ln w75"></i><i class="ln w85"></i><i class="ln w60"></i><i class="ln w80"></i><i class="ln w45"></i></div></div>
+      <div class="paper" aria-hidden="true" style="--w:150px;--h:200px;--xn:-13;--yn:15;--r:7deg;--dl:.18;--i:2"><div class="float leaf rep" style="--hc:#B4365A"><i class="hd"></i><i class="ln w55"></i><i class="ln w40"></i><b>THYROID PROFILE</b><i class="ln w85"></i><i class="ln w70"></i><i class="ln w90"></i><i class="ln w50"></i><i class="ln w75"></i></div></div>
+      <div class="paper" aria-hidden="true" style="--w:140px;--h:180px;--xn:15;--yn:-3;--r:-6deg;--dl:.06;--i:3"><div class="float leaf rx"><i class="hd"></i><i class="ln w50"></i><b class="rxs">℞</b><svg viewBox="0 0 120 64" fill="none" stroke="#3A4A78" stroke-width="2.4" stroke-linecap="round"><path d="M6 10c8-8 12 8 20 0s12 8 20 0 12 8 20 0 10 6 16 2"/><path d="M6 28c8-8 12 8 20 0s12 8 20 0 12 6 18 1"/><path d="M6 46c8-8 12 8 20 0s10 7 16 2"/></svg><svg class="sig" viewBox="0 0 60 24" fill="none" stroke="#1E2A4A" stroke-width="2" stroke-linecap="round"><path d="M4 18c6-14 10-14 10-4s6 8 10-2 6 10 12 2 8 0 18-4"/></svg></div></div>
+      <div class="paper" aria-hidden="true" style="--w:176px;--h:124px;--xn:33;--yn:15;--r:-9deg;--dl:.22;--i:4"><div class="float leaf vac"><b>IMMUNISATION RECORD</b><div class="grid"><i></i><i class="ok"></i><i class="ok"></i><i></i><i class="ok"></i><i class="ok"></i><i></i><i class="ok"></i><i></i><i></i><i></i><i></i></div></div></div>
+      <div class="paper" aria-hidden="true" style="--w:196px;--h:66px;--xn:-30;--yn:17;--r:5deg;--dl:.14;--i:5"><div class="float chat"><div class="pdf"><b>PDF</b><span>CBC report final (2).pdf</span></div><small>9:12 PM</small></div></div>
+      <div class="paper" aria-hidden="true" style="--w:112px;--h:112px;--xn:-8;--yn:-16;--r:-5deg;--dl:.04;--i:6"><div class="float sticky">Ask Dr. about Kabir's booster?</div></div>
+      <div class="paper" aria-hidden="true" style="--w:92px;--h:186px;--xn:8;--yn:19;--r:12deg;--dl:.26;--i:7"><div class="float leaf bill"><b>MEDICAL STORE</b><i class="ln w90"></i><i class="ln w70"></i><i class="ln w85"></i><i class="ln w60"></i><i class="ln w80"></i><p><span>TOTAL</span><span>₹486</span></p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Reading a report: a line passes over the paper and each value lands in the list. -->
+<section class="pin read" data-scene="read" style="--len:290vh">
+  <div class="stage">
+    <div class="captions">
+      <h2 class="title cap c1">Point the camera at a report.</h2>
+      <p class="title cap c2">Doclet reads the values, right on the phone.</p>
+      <p class="title cap c3">Not sure of one? It asks you. Nothing is guessed.</p>
+      <p class="title cap c4">You check it against the paper. It is filed.</p>
+    </div>
+    <div class="bench" aria-hidden="true">
+      <div class="sheet">
+        <div class="sh-head"><i class="logo"></i><div><i class="ln w70"></i><i class="ln w45"></i></div></div>
+        <div class="sh-meta"><i class="ln w55"></i><i class="ln w35"></i></div>
+        <b class="sh-title">BLOOD COUNT REPORT</b>
+        <div class="sh-th"><span>Test</span><span>Result</span><span>Unit</span><span>Reference</span></div>
+        <div class="sh-row"><span>Hemoglobin</span><span>14.2</span><span>g/dL</span><span>13.0 - 17.0</span></div>
+        <div class="sh-row"><span>Hematocrit</span><span>42.9</span><span>%</span><span>40.0 - 50.0</span></div>
+        <div class="sh-row"><span>MCV</span><span>88.6</span><span>fL</span><span>83.0 - 101.0</span></div>
+        <div class="sh-row"><span>MCH</span><span>29.3</span><span>pg</span><span>27.0 - 32.0</span></div>
+        <div class="sh-row smudge"><span>MCHC</span><span>33.1</span><span>g/dL</span><span>31.5 - 34.5</span></div>
+        <div class="sh-foot"><i class="ln w40"></i><i class="ln w25"></i></div>
+        <i class="scan"></i>
+        <i class="vf tl"></i><i class="vf tr"></i><i class="vf bl"></i><i class="vf br"></i>
+      </div>
+      <div class="reader">
+        <div class="rd-head">Read from the report</div>
+        <div class="rd-row"><i class="tick"></i><div class="nm">Hemoglobin</div><div class="vl"><b>14.2</b> <span>g/dL</span><small>13.0 - 17.0</small></div></div>
+        <div class="rd-row"><i class="tick"></i><div class="nm">Hematocrit</div><div class="vl"><b>42.9</b> <span>%</span><small>40.0 - 50.0</small></div></div>
+        <div class="rd-row"><i class="tick"></i><div class="nm">MCV</div><div class="vl"><b>88.6</b> <span>fL</span><small>83.0 - 101.0</small></div></div>
+        <div class="rd-row"><i class="tick"></i><div class="nm">MCH</div><div class="vl"><b>29.3</b> <span>pg</span><small>27.0 - 32.0</small></div></div>
+        <div class="rd-row ask"><i class="tick"></i><div class="nm">MCHC<em>Check this one</em></div><div class="vl"><b>33.1</b> <span>g/dL</span><small>31.5 - 34.5</small></div></div>
+        <div class="filed"><i>AM</i>Filed under Arjun</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3b. The family: two files, two colours, sliding apart. -->
+<section class="block family" data-scene="pass">
+  <i class="glow g1" aria-hidden="true"></i><i class="glow g2" aria-hidden="true"></i>
+  <div class="inner center">
+    <p class="eyebrow" data-reveal style="color:var(--warm)">The whole family</p>
+    <h2 class="title" data-reveal style="--d:1">One phone for everyone you look after.</h2>
+    <p class="sub" data-reveal style="--d:2">Parents, children, grandparents and pets each get their own file and their own colour. A report goes to the person it names.</p>
+    <div class="people" data-reveal style="--d:3" aria-hidden="true">
+      <span style="--c:#2F6FED"><i>AM</i>Arjun</span><span style="--c:#D9486B"><i>M</i>Meera</span><span style="--c:#E08A1E"><i>K</i>Kabir</span><span style="--c:#12877C"><i>D</i>Dadi</span><span style="--c:#7C5CE6"><i>B</i>Bruno</span>
+    </div>
+    <div class="duo">
+      <div class="phone pa"><img loading="lazy" src="shot-home.png" width="603" height="1311" alt="A parent's file, in blue."></div>
+      <div class="phone pb"><img loading="lazy" src="shot-child.png" width="603" height="1311" alt="A child's file, in orange: growth, vaccines and medicines."></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Reminders: the lock screen on the morning a vaccination is due. -->
+<section class="block">
+  <div class="inner split flip">
+    <div class="copy">
+      <p class="eyebrow" data-reveal style="color:var(--pink)">Reminders</p>
+      <h2 class="title" data-reveal style="--d:1">It remembers, so you don't have to.</h2>
+      <p class="sub" data-reveal style="--d:2">The next vaccination, on the date your doctor gave. Each medicine, at each of its times.</p>
+      <ul class="points pinkish" data-reveal style="--d:3">
+        <li>Vaccinations: the evening before and the morning of.</li>
+        <li>Medicines: tick a dose straight from the reminder. Part of Doclet Plus.</li>
+        <li>Only what your doctor said. Doclet never works out a schedule.</li>
+      </ul>
+    </div>
+    <div class="tilt" data-scene="pass"><div class="phone" aria-hidden="true"><div class="screen wall">
+      <div class="lk-date">Monday, 14 December</div>
+      <div class="lk-time">9:00</div>
+      <div class="notif" data-reveal="drop" style="--d:3"><img src="icon.png" alt=""><div><b>Vaccination due<time>now</time></b><span>Kabir · Mon, 14 Dec · Typhoid booster</span></div></div>
+      <div class="notif" data-reveal="drop" style="--d:7"><img src="icon.png" alt=""><div><b>Time for Paracetamol<time>8:00 AM</time></b><span>500 mg · after food</span><div class="acts"><i>Taken</i><i>In 30 minutes</i></div></div></div>
+    </div></div></div>
+  </div>
+</section>
+
+<!-- 5. Privacy, on black. -->
+<div class="dark" id="privacy">
+  <section class="block">
+    <div class="inner">
+      <div class="center lede">
+        <p class="eyebrow" data-reveal>Privacy</p>
+        <h2 class="title" data-reveal style="--d:1">Your family's health is nobody's business but yours.</h2>
+        <p class="sub" data-reveal style="--d:2">So Doclet has nowhere to send it.</p>
+      </div>
+      <div class="zeros">
+        <div class="zero" data-reveal style="--c:#6B9BFF"><svg viewBox="0 0 120 160" aria-hidden="true"><ellipse cx="60" cy="80" rx="62" ry="42" pathLength="100"/></svg><h3>accounts</h3><p>No sign-up, no email, no phone number. Open the app and start.</p></div>
+        <div class="zero" data-reveal style="--c:#3FC2B4;--d:2"><svg viewBox="0 0 120 160" aria-hidden="true"><ellipse cx="60" cy="80" rx="62" ry="42" pathLength="100"/></svg><h3>servers</h3><p>There is nowhere to send your records. We never have them.</p></div>
+        <div class="zero" data-reveal style="--c:#F07A98;--d:4"><svg viewBox="0 0 120 160" aria-hidden="true"><ellipse cx="60" cy="80" rx="62" ry="42" pathLength="100"/></svg><h3>trackers</h3><p>No ads and no analytics, in the app or on this website.</p></div>
+      </div>
+
+      <div class="air" data-reveal>
+        <div class="plane" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.500c0-.830-.670-1.500-1.500-1.500S10 2.670 10 3.500V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500l8 2.500z"/></svg></div>
+        <div>
+          <h3>Turn on airplane mode. Doclet works the same.</h3>
+          <p>Reports are read by the iPhone itself, so nothing is uploaded to be read. The records are encrypted where they sit and kept out of iCloud backups. The one thing that uses the internet is buying Doclet Plus, through Apple.</p>
+        </div>
+        <div class="switch" aria-hidden="true"><i></i></div>
+      </div>
+      <p class="center" data-reveal><a class="more" href="privacy.html">Read the privacy policy <span aria-hidden="true">›</span></a></p>
+    </div>
+  </section>
+</div>
+
+<!-- 6. What it will not do. -->
+<section class="block never">
+  <div class="inner center">
+    <p class="eyebrow" data-reveal>What Doclet is not</p>
+    <h2 class="title" data-reveal style="--d:1">It reads your reports.<br>It never interprets them.</h2>
+    <div class="asprinted" data-reveal style="--d:2" aria-hidden="true">
+      <div><b>Hemoglobin</b><small>25 Apr 2026</small></div>
+      <div class="v"><b>14.2</b> <span>g/dL</span><small>13.0 - 17.0</small></div>
+      <i class="tag t1">the value, as printed</i><i class="tag t2">the range from your own report</i>
+    </div>
+    <div class="nevers" data-reveal style="--d:3"><span>“Looks normal”</span><span>“That is too low”</span><span>“You should see a doctor”</span></div>
+    <p class="sub" data-reveal style="--d:4">Doclet never says any of this. It shows what your report says, exactly as printed, with any H or L mark the lab put next to it. What it means is your doctor's job.</p>
+  </div>
+</section>
+
+<!-- 7. The rest of the file. -->
+<section class="block rest">
+  <div class="inner">
+    <h2 class="title center" data-reveal>And everything else a family file needs.</h2>
+    <div class="bento">
+      <div class="tile t-search" data-reveal>
+        <div class="vis" aria-hidden="true">
+          <div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.500-3.500"/></svg><span data-type="hemoglobn">hemoglobn</span><i class="caret"></i></div>
+          <div class="result"><small>Tests, closest spelling</small><div><b>Hemoglobin</b><span><b>14.2</b> g/dL</span></div></div>
+        </div>
+        <h3>Search that forgives</h3><p>Type it the way you remember it. Doclet finds the test, the record or the month anyway.</p>
+      </div>
+      <div class="tile t-card" data-reveal style="--d:1">
+        <div class="vis" aria-hidden="true"><div class="cardpages"><div class="leaf vac"><b>IMMUNISATION RECORD</b><div class="grid"><i></i><i class="ok"></i><i class="ok"></i><i></i><i class="ok"></i><i></i><i></i><i></i><i></i></div></div><div class="leaf vac"><b>PAGE 2</b><div class="grid"><i></i><i class="ok"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="add">+</div></div></div>
+        <h3>The vaccination card, always with you</h3><p>A picture of every page, retaken after each visit. For children and for pets.</p>
+      </div>
+      <div class="tile t-time" data-reveal>
+        <div class="vis" aria-hidden="true"><div class="overtime"><div><small>12 Jan</small><b>13.6</b></div><div><small>25 Apr</small><b>14.2</b></div><div><small>3 Sep</small><b>14.0</b></div></div></div>
+        <h3>Results over time</h3><p>Every result a test ever had, side by side, across labs.</p>
+      </div>
+      <div class="tile t-backup" data-reveal style="--d:1">
+        <div class="vis" aria-hidden="true"><div class="file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2.500"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><div><b>Family.docletbackup</b><span>••••••••••</span></div></div></div>
+        <h3>Your own backup</h3><p>One file, locked with a password only you know, kept wherever you choose.</p>
+      </div>
+      <div class="tile t-lock" data-reveal style="--d:2">
+        <div class="vis" aria-hidden="true"><svg class="faceid" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20v-6a8 8 0 0 1 8-8h6M44 6h6a8 8 0 0 1 8 8v6M58 44v6a8 8 0 0 1-8 8h-6M20 58h-6a8 8 0 0 1-8-8v-6"/><path d="M22 24v5M42 24v5M32 24v10l-3 2M23 42c5 5 13 5 18 0"/></svg></div>
+        <h3>A lock on the door</h3><p>Face ID or your passcode each time the app is opened, if you turn it on.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. The price. -->
+<section class="block price" id="pricing">
+  <div class="inner">
+    <p class="eyebrow center" data-reveal>Price</p>
+    <h2 class="title center" data-reveal style="--d:1">Free to start.<br>₹499 a year to keep going.</h2>
+    <div class="plans">
+      <div class="plan" data-reveal>
+        <h3>Free</h3>
+        <div class="amount">₹0</div>
+        <p class="or">for as long as you like</p>
+        <ul class="points">
+          <li>3 lab reports and 1 prescription, for the whole family</li>
+          <li>The vaccination card, growth, visits and reminders, without limit</li>
+          <li>Search, results over time, backup and restore</li>
+          <li>Everything you saved stays yours, for good</li>
+        </ul>
+      </div>
+      <div class="plan plus" data-reveal style="--d:1">
+        <h3>Doclet Plus</h3>
+        <div class="amount">₹499 <span>a year</span></div>
+        <p class="or">or ₹59 a month</p>
+        <ul class="points">
+          <li>As many reports and prescriptions as you need</li>
+          <li>Medicines, with a reminder at each time and a tick for every dose</li>
+          <li>Everything in Free</li>
+        </ul>
+      </div>
+    </div>
+    <p class="small" data-reveal>Doclet is launching in India first; prices are for India and include taxes. Doclet Plus is bought inside the app with your Apple Account and renews until you cancel, which you can do at any time in Settings › your name › Subscriptions. If it ends, nothing you saved is removed. The details are in the <a href="terms.html">terms</a>.</p>
+  </div>
+</section>
+
+<!-- 9. Who made it, and the way out of the drawer. -->
+<section class="block about" id="about">
+  <div class="inner">
+    <div class="maker" data-reveal>
+      <img src="mascot.png" width="400" height="387" alt="">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2>Made in India, for families like ours.</h2>
+        <p>Doclet is an independent app. It began with one family's folder of lab reports, prescriptions and a baby's vaccination card, and the wish to have all of it in one place without handing it to anyone's server.</p>
+        <p>That is still the whole idea: your records, on your phone, in your hands. Questions and ideas are welcome on the <a href="support.html">support page</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="finale">
+  <i class="glow g1" aria-hidden="true"></i><i class="glow g2" aria-hidden="true"></i>
+  <h2 class="display" data-reveal>Close the drawer.</h2>
+  <p class="sub" data-reveal style="--d:1">Your family's health file, in your pocket and nobody else's.</p>
+  <p data-reveal style="--d:2"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Coming soon to the App Store</span></p>
+</section>
+
+</main>
+
+<div class="inner">
+  <footer>
+    <span>© 2026 Doclet</span>
+    <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></span>
+    <span class="note">Doclet is a record-keeping app. It does not give medical advice.</span>
+  </footer>
+</div>
+<script src="home.js" defer></script>
+</body>
+</html>

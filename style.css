@@ -1,0 +1,62 @@
+/* Doclet's public pages: what every page shares, and the written pages (privacy, terms, support).
+   The home page adds home.css. The app's own calm page: one accent, soft cards, no borders, and
+   the same colours lifted for a dark reader. No fonts, scripts or images are loaded from anyone
+   else's server: a page about privacy should not hand its readers to a third party. */
+:root {
+  --bg: #F4F7FC; --card: #FFFFFF; --text: #16213A; --muted: #5F6B85; --faint: #9AA4B8;
+  --primary: #2F6FED; --on-primary: #FFFFFF; --soft: #E3ECFD; --strong: #1E4FB8; --border: #E6E9F0;
+  --warm: #E08A1E; --warm-soft: #FCEBD5;
+  --teal: #12877C; --pink: #D9486B; --violet: #7C5CE6; --green: #2E9E6B; --amber: #B45309;
+  --bezel: #101828; --shadow: 0 28px 60px rgba(22, 33, 58, 0.18);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0F141D; --card: #1A2130; --text: #E9EDF4; --muted: #A3ACBE; --faint: #6E7890;
+          --primary: #6B9BFF; --on-primary: #0F141D; --soft: #1F2D4D; --strong: #BFD3FF; --border: #2A3344;
+          --warm: #F0A848; --warm-soft: #3A2B14;
+          --teal: #3FC2B4; --pink: #F07A98; --violet: #A98EFF; --green: #5BCB93; --amber: #F1B24A;
+          --bezel: #05080F; --shadow: 0 28px 60px rgba(0, 0, 0, 0.55); }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; }
+
+/* The bar at the top of every page: the name on the left, the pages on the right. It stays put
+   and lets the page show through, softly. */
+.bar { position: sticky; top: 0; z-index: 50; background: rgba(244, 247, 252, 0.78); background: color-mix(in srgb, var(--bg) 76%, transparent); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid rgba(128, 138, 160, 0.16); }
+@media (prefers-color-scheme: dark) { .bar { background: rgba(15, 20, 29, 0.78); background: color-mix(in srgb, var(--bg) 76%, transparent); } }
+.bar-in { max-width: 1080px; margin: 0 auto; padding: 0 20px; height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.bar.narrow .bar-in { max-width: 720px; }
+.brand { display: flex; align-items: center; gap: 9px; color: var(--text); font-weight: 800; font-size: 18px; letter-spacing: -0.2px; }
+.brand:hover { text-decoration: none; }
+.brand img { width: 28px; height: 28px; border-radius: 7px; }
+.bar nav { display: flex; gap: 2px; margin-right: -10px; }
+.bar nav a { color: var(--muted); padding: 6px 10px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+.bar nav a:hover { color: var(--text); text-decoration: none; }
+.bar nav a[aria-current] { color: var(--text); }
+
+/* The written pages. */
+.wrap { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+h1 { font-size: 34px; line-height: 1.12; letter-spacing: -0.6px; margin: 0 0 6px; }
+.updated { color: var(--muted); font-size: 15px; margin: 0 0 24px; }
+h2 { font-size: 20px; margin: 32px 0 10px; }
+p, li { color: var(--text); }
+.card { background: var(--card); border-radius: 20px; padding: 20px 22px; margin: 16px 0; }
+.card.tint { background: var(--soft); color: var(--strong); }
+.card.tint p { color: var(--strong); margin: 0; }
+.card h3 { margin: 0 0 6px; font-size: 17px; }
+.card p { margin: 0; color: var(--muted); }
+.card p + p { margin-top: 10px; }
+.muted { color: var(--muted); }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+.email { font-weight: 700; font-size: 20px; }
+code { font: 0.92em ui-monospace, "SF Mono", Menlo, monospace; background: var(--soft); color: var(--strong); padding: 1px 6px; border-radius: 6px; }
+footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--faint); font-size: 14px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; }
+footer .note { flex-basis: 100%; }
+@media (max-width: 560px) {
+  h1 { font-size: 28px; }
+  .wrap { padding-top: 28px; }
+}
